@@ -1,29 +1,193 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASISMATEC S.A.S. - Soluciones Tecnológicas</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ASISMATEC S.A.S. — Asesoría estratégica, infraestructura IT, soporte técnico y desarrollo de sistemas ERP en Guayaquil, Ecuador.">
+  <title>ASISMATEC | Tecnología y Sistemas</title>
+  <link rel="icon" type="image/png" href="assets/img/logos/imagotipo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="bg-gray-900 text-gray-100 font-sans min-h-screen flex flex-col justify-between">
-    <header class="py-6 px-8 border-b border-gray-800 flex justify-between items-center max-w-6xl mx-auto w-full">
-        <h1 class="text-2xl font-bold tracking-wider text-blue-400">ASISMATEC</h1>
-        <nav class="space-x-6 text-sm text-gray-400">
-            <a href="#servicios" class="hover:text-white transition">Servicios</a>
-            <a href="#contacto" class="hover:text-white transition">Contacto</a>
-        </nav>
-    </header>
-    <main class="flex-grow flex items-center justify-center px-6 py-12">
-        <div class="text-center max-w-2xl">
-            <span class="bg-blue-900/50 text-blue-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider border border-blue-700/50">Infraestructura y Sistemas</span>
-            <h2 class="text-4xl sm:text-5xl font-extrabold mt-6 mb-4 tracking-tight">Innovación y Soporte Tecnológico</h2>
-            <p class="text-gray-400 text-lg mb-8">Soluciones integrales en administración de redes, infraestructura IT y desarrollo de sistemas a su medida.</p>
-            <a href="mailto:contacto@asismatec.com" class="bg-blue-600 hover:bg-blue-500 text-white font-medium px-8 py-3 rounded-lg shadow-lg transition duration-200">Contáctenos</a>
+<body>
+  <header class="sticky-top bg-white border-bottom shadow-sm">
+    <nav class="navbar navbar-expand-lg container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2 py-0" href="#inicio">
+        <img src="assets/img/logos/imagotipo.png" alt="Imagotipo ASISMATEC" class="brand-logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuAsismatec" aria-controls="menuAsismatec" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuAsismatec">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#modulos">Módulos ERP</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Portada -->
+    <section id="inicio" class="cover d-flex justify-content-center align-items-center flex-column text-center px-3">
+      <span class="badge-pill-tech mb-3">ASISMATEC S.A.S. · Guayaquil</span>
+      <h1 class="display-4 fw-bold">ASISMATEC</h1>
+      <p class="lead mb-4">Asesoría estratégica que impulsa tu éxito</p>
+      <div class="d-flex flex-wrap gap-2 justify-content-center">
+        <a href="#servicios" class="btn btn-brand-primary px-4 py-2">Conocer más</a>
+        <a href="#modulos" class="btn btn-outline-light px-4 py-2">Ver módulos ERP</a>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Nuestros Servicios</h2>
+          <p class="text-muted mx-auto max-w-600">Soluciones integrales en consultoría, software, soporte e infraestructura.</p>
         </div>
-    </main>
-    <footer class="py-6 text-center text-xs text-gray-500 border-t border-gray-800">
-        &copy; 2026 ASISMATEC S.A.S. Todos los derechos reservados.
-    </footer>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <div class="card-img-top">
+                <img src="assets/img/illustrations/asesoria.svg" alt="Consultores brindando asesoría tecnológica">
+              </div>
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Asesoría</h5>
+                <p class="card-text flex-grow-1">Optimiza tus sistemas con consultoría experta.</p>
+                <a href="#contacto" class="btn btn-brand-primary mt-2">Saber más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <div class="card-img-top">
+                <img src="assets/img/illustrations/sistemas.svg" alt="Código en pantalla representando sistemas tecnológicos">
+              </div>
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Sistemas</h5>
+                <p class="card-text flex-grow-1">Desarrollo de software a la medida de tu negocio.</p>
+                <a href="#modulos" class="btn btn-brand-primary mt-2">Explorar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <div class="card-img-top">
+                <img src="assets/img/illustrations/mantenimiento.svg" alt="Técnico dando mantenimiento a hardware y software">
+              </div>
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Mantenimiento</h5>
+                <p class="card-text flex-grow-1">Soporte técnico para mantener tus sistemas eficientes.</p>
+                <a href="#contacto" class="btn btn-brand-primary mt-2">Ver servicios</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <div class="card-img-top">
+                <img src="assets/img/illustrations/tecnologia.svg" alt="Innovación tecnológica con dispositivos avanzados">
+              </div>
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title">Tecnología</h5>
+                <p class="card-text flex-grow-1">Implementamos soluciones innovadoras para tu empresa.</p>
+                <a href="#contacto" class="btn btn-brand-primary mt-2">Descubre más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boletín -->
+    <section id="nosotros" class="py-5 bg-light">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-5 text-center">
+            <img src="assets/img/illustrations/suscripcion.svg" class="img-fluid suscripcion-img" alt="Suscripción - Persona con laptop">
+          </div>
+          <div class="col-12 col-md-7">
+            <h3 class="section-title">Suscríbete a nuestro boletín</h3>
+            <p class="text-muted">Recibe las últimas novedades, guías de infraestructura y consejos tecnológicos directamente en tu correo.</p>
+            <form action="https://formspree.io/f/tu-codigo" method="POST" class="row g-2">
+              <div class="col-12 col-sm-8">
+                <label for="email" class="visually-hidden">Correo electrónico</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="correo@empresa.com" required>
+              </div>
+              <div class="col-12 col-sm-4 d-grid">
+                <button type="submit" class="btn btn-brand-primary">Enviar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Módulos ERP -->
+    <section id="modulos" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Nuestros Módulos</h2>
+          <p class="text-muted mx-auto max-w-600">Elige los módulos que necesites. Nuestro ERP es flexible y se adapta a tu negocio.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="module-card h-100 text-center">
+              <h5>AsisPedidos</h5>
+              <p class="mb-0 text-muted">Gestión completa de pedidos desde la solicitud hasta la entrega.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="module-card h-100 text-center">
+              <h5>AsisClientes</h5>
+              <p class="mb-0 text-muted">Control de clientes, historial de compras y seguimiento personalizado.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="module-card h-100 text-center">
+              <h5>AsisInventario</h5>
+              <p class="mb-0 text-muted">Inventario en tiempo real, control de stock y reportes automáticos.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="module-card h-100 text-center">
+              <h5>AsisVentas</h5>
+              <p class="mb-0 text-muted">Gestión de ventas, cotizaciones, facturación y seguimiento comercial.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto y Mapa -->
+    <section id="contacto" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title">Contáctanos</h2>
+        <p class="text-muted">Si tienes alguna pregunta o necesitas más información, escríbenos a <a href="mailto:contacto@asismatec.com">contacto@asismatec.com</a>.</p>
+        <div class="responsive-iframe rounded overflow-hidden shadow-sm">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d180424.04266894198!2d-80.08241672146639!3d-2.211841337054427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d13cbe855805f%3A0x8015a492f4fca473!2sGuayaquil!5e0!3m2!1ses!2sec!4v1749154267108!5m2!1ses!2sec" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de ASISMATEC en Guayaquil"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 bg-brand-dark text-white-50 text-center small">
+    <div class="container">
+      &copy; 2026 ASISMATEC S.A.S. · Guayaquil, Ecuador. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
